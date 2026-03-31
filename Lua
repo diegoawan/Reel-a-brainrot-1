@@ -1,3 +1,9 @@
+local Window = getgenv().Window
+if not Window then
+    warn("Window not found. Make sure loader runs first.")
+    return
+end
+
 local Players = game:GetService("Players")
 local RS = game:GetService("ReplicatedStorage")
 
@@ -12,9 +18,9 @@ local FishingRod = RemoteHandler:WaitForChild("FishingRod")
 local RodMutation = RemoteHandler:WaitForChild("RodMutation")
 local Merchant = RemoteHandler:WaitForChild("StPatricksMerchantBuy")
 
-local Main = Window:CreateTab("Main",4483362458)
-local Upgrades = Window:CreateTab("Upgrades",4483362458)
-local Event = Window:CreateTab("Event",4483362458)
+local Main = Window:CreateTab("Reel Main", 4483362458)
+local Upgrades = Window:CreateTab("Reel Upgrades", 4483362458)
+local Event = Window:CreateTab("Reel Event", 4483362458)
 
 local AutoFishing=false
 local AutoMoney=false
